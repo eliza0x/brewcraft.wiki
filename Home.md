@@ -1,1 +1,1 @@
-Welcome to the brewcraft wiki!
+ざっくりとアイデアをまとめておく場所
